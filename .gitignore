@@ -1,0 +1,27 @@
+# Environment (recreate with: uv sync)
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Datasets (download from DANDI 000034; never commit)
+*.nwb
+data/
+000034/
+
+# Sorter working dirs & caches (regenerable)
+work/
+work_real/
+sorter_runs*/
+sorter_output*/
+filtered_bin/
+**/filtered_bin/
+.kilosort/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+slurm-*.out
+
+# Result figures are regenerable; uncomment to ignore them too
+# figs_paper/
