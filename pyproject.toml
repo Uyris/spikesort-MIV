@@ -5,12 +5,16 @@ description = "Reproducing Buccino et al. 2020 spike-sorting evaluation with mod
 requires-python = ">=3.11,<3.13"
 dependencies = [
     "spikeinterface[full,widgets]>=0.104,<0.105",
+    "probeinterface>=0.3",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "seaborn>=0.13",
     "hdbscan>=0.8.40",
     "torch>=2.6",
     "kilosort>=4.0",
     "dandi>=0.60",
     "pynwb",
-    "seaborn>=0.13",
     "nbformat",
     "nbconvert",
     "ipykernel",
