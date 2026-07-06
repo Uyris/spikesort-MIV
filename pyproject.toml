@@ -18,6 +18,9 @@ dependencies = [
     "nbformat",
     "nbconvert",
     "ipykernel",
+    "mountainsort5>=0.5.9",
+    "mountainsort4>=1.0.7",
+    "herdingspikes>=0.4.6",
 ]
 
 [tool.uv]
