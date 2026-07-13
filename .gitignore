@@ -18,6 +18,7 @@ filtered_bin/
 **/filtered_bin/
 .kilosort/
 .ipynb_checkpoints/
+low mea count
 
 # Logs
 *.log
